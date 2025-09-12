@@ -1,0 +1,455 @@
+{
+  "petProducts": [
+    {
+      "id": 1,
+      "name": "Premium Dog Food",
+      "category": "food",
+      "price": 49.99,
+      "image": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.chewy.com%2Famerican-natural-premium-original%2Fdp%2F126280&psig=AOvVaw0WrK7ObjpVJNGWD2XP_a5E&ust=1757805073093000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJilwr6s1I8DFQAAAAAdAAAAABAL",
+      "description": "High-quality protein-rich food for adult dogs"
+    },
+    {
+      "id": 2,
+      "name": "Grain-Free Cat Food",
+      "category": "food",
+      "price": 39.99,
+      "image": "https://www.primacat.com/sites/default/files/product_images/80939e8cb541e65a0632a5e10f3bda20db42ca8b_9131_9132_PrimaCat_ChickenGrainFree.png",
+      "description": "Natural grain-free food for sensitive cats"
+    },
+    {
+      "id": 3,
+      "name": "Dental Chew Sticks",
+      "category": "food",
+      "price": 14.99,
+      "image": "https://m.media-amazon.com/images/I/81b46zdFYSL.jpg",
+      "description": "Tasty dental sticks that help clean dog teeth"
+    },
+    {
+      "id": 4,
+      "name": "Wet Puppy Food",
+      "category": "food",
+      "price": 27.49,
+      "image": "https://www.purina.com/sites/default/files/styles/social_share/public/products/2023-04/puppy-chow-wet-real-beef-1.png?h=1e66e246&itok=A8t3O9PF",
+      "description": "Soft and nutritious wet food specially formulated for puppies"
+    },
+    {
+      "id": 5,
+      "name": "Cat Treats Variety Pack",
+      "category": "food",
+      "price": 17.89,
+      "image": "https://m.media-amazon.com/images/I/81wyRZBKJ3L._UF894,1000_QL80_.jpg",
+      "description": "A selection of crunchy and soft treats for cats"
+    },
+    {
+      "id": 6,
+      "name": "Organic Dog Biscuits",
+      "category": "food",
+      "price": 11.99,
+      "image": "https://i.ebayimg.com/images/g/2rcAAOSwMntjs1eQ/s-l1200.jpg",
+      "description": "Oven-baked organic biscuits with natural ingredients"
+    },
+
+    {
+      "id": 7,
+      "name": "Interactive Cat Toy",
+      "category": "toys",
+      "price": 19.99,
+      "image": "https://m.media-amazon.com/images/I/71Pc1duNvML._AC_SY450_.jpg",
+      "description": "Engaging feather wand toy for active play"
+    },
+    {
+      "id": 8,
+      "name": "Plush Squeaky Toy",
+      "category": "toys",
+      "price": 12.99,
+      "image": "https://i.pinimg.com/736x/bd/a4/f0/bda4f0656b3186e0ccf5a05337c82418.jpg",
+      "description": "Soft plush squeaky toy for dogs of all sizes"
+    },
+    {
+      "id": 9,
+      "name": "Cat Tunnel Toy",
+      "category": "toys",
+      "price": 22.99,
+      "image": "https://m.media-amazon.com/images/I/61v7p39INuL._AC_SL1200_.jpg",
+      "description": "Foldable tunnel toy for curious and playful cats"
+    },
+    {
+      "id": 10,
+      "name": "Rope Tug Toy",
+      "category": "toys",
+      "price": 10.49,
+      "image": "https://m.media-amazon.com/images/I/71mHMA2tEXL.jpg",
+      "description": "Durable rope for interactive tug and chew games"
+    },
+    {
+      "id": 11,
+      "name": "Laser Pointer for Cats",
+      "category": "toys",
+      "price": 8.99,
+      "image": "https://m.media-amazon.com/images/I/51NQpy-+3TL._UF1000,1000_QL80_.jpg",
+      "description": "Laser pointer for endless fun and exercise"
+    },
+    {
+      "id": 12,
+      "name": "Treat-Dispensing Ball",
+      "category": "toys",
+      "price": 16.99,
+      "image": "https://m.media-amazon.com/images/I/71fhMmONcLL.jpg",
+      "description": "Interactive ball that rewards pets with treats as they play"
+    },
+
+    {
+      "id": 13,
+      "name": "Cozy Pet Sweater",
+      "category": "clothes",
+      "price": 24.99,
+      "image": "https://m.media-amazon.com/images/I/618xYpi0+SL._UF1000,1000_QL80_.jpg",
+      "description": "Warm and stylish sweater for small dogs"
+    },
+    {
+      "id": 14,
+      "name": "Winter Dog Jacket",
+      "category": "clothes",
+      "price": 29.99,
+      "image": "https://m.media-amazon.com/images/I/81+BXoOS6ML.jpg",
+      "description": "Insulated jacket to keep dogs warm in cold weather"
+    },
+    {
+      "id": 15,
+      "name": "Funny Pet Costume",
+      "category": "clothes",
+      "price": 19.99,
+      "image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/30/1272104/1.jpg?4985",
+      "description": "Adorable and humorous costume for special occasions"
+    },
+    {
+      "id": 16,
+      "name": "Raincoat for Dogs",
+      "category": "clothes",
+      "price": 26.5,
+      "image": "https://m.media-amazon.com/images/I/5111TbkKdYL._UF1000,1000_QL80_.jpg",
+      "description": "Lightweight waterproof raincoat with hood"
+    },
+    {
+      "id": 17,
+      "name": "Pet Pajamas",
+      "category": "clothes",
+      "price": 21.49,
+      "image": "https://m.media-amazon.com/images/I/71mqzcU9W0L._UF1000,1000_QL80_.jpg",
+      "description": "Soft pajamas to keep pets warm and cozy at night"
+    },
+    {
+      "id": 18,
+      "name": "Cooling Vest for Summer",
+      "category": "clothes",
+      "price": 23.99,
+      "image": "https://m.media-amazon.com/images/I/71Of+aWzCJL._UF350,350_QL80_.jpg",
+      "description": "Breathable vest to help pets stay cool on hot days"
+    },
+
+    {
+      "id": 19,
+      "name": "Dog Grooming Kit",
+      "category": "grooming",
+      "price": 34.99,
+      "image": "https://i5.walmartimages.com/seo/Dog-Clippers-Cordless-Dog-Grooming-Kit-Professional-Quiet-Electric-Pets-Hair-Trimmers_d0826f70-773d-49c4-a42b-4005d0a81530.36753bcc11f63a730d089e2630dcc0b0.jpeg",
+      "description": "Complete grooming set with brushes and nail clippers"
+    },
+    {
+      "id": 20,
+      "name": "Pet Shampoo & Conditioner",
+      "category": "grooming",
+      "price": 18.49,
+      "image": "https://m.media-amazon.com/images/I/A168nYglluL.png",
+      "description": "Gentle shampoo and conditioner for healthy pet fur"
+    },
+    {
+      "id": 21,
+      "name": "Pet Hair Removal Brush",
+      "category": "grooming",
+      "price": 9.99,
+      "image": "https://images.pexels.com/photos/5844569/pexels-photo-5844569.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Efficient brush for removing loose hair from coats"
+    },
+    {
+      "id": 22,
+      "name": "Pet Nail Grinder",
+      "category": "grooming",
+      "price": 25.95,
+      "image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/48/6075783/1.jpg?8297",
+      "description": "Rechargeable nail grinder for safe and painless trimming"
+    },
+    {
+      "id": 23,
+      "name": "Ear Cleaning Wipes",
+      "category": "grooming",
+      "price": 13.75,
+      "image": "https://m.media-amazon.com/images/I/61lzuwbWa5L.jpg",
+      "description": "Alcohol-free wipes to keep pet ears clean and odor-free"
+    },
+    {
+      "id": 24,
+      "name": "Deshedding Glove",
+      "category": "grooming",
+      "price": 11.49,
+      "image": "https://m.media-amazon.com/images/I/81fE849W36L._AC_SL1500_.jpg",
+      "description": "Glove-style brush that gently removes excess fur"
+    }
+  ],
+  "adoptablePets": [
+    {
+      "id": 1,
+      "name": "Buddy",
+      "type": "dog",
+      "breed": "Golden Retriever",
+      "age": "2 years",
+      "image": "https://images.ctfassets.net/m5ehn3s5t7ec/KtxCRW7y0LXNYcn6BHPPD/065b05bda2e516ea6a5887ce9856d1db/Golden_Retriever__Price.webp",
+      "description": "Friendly and energetic dog looking for an active family"
+    },
+    {
+      "id": 2,
+      "name": "Charlie",
+      "type": "dog",
+      "breed": "Beagle",
+      "age": "3 years",
+      "image": "https://th.bing.com/th/id/OIP.sn4JPFB9pw2PaI3Ao6DWigHaFX?w=281&h=203&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Well-trained dog perfect for families with children"
+    },
+    {
+      "id": 3,
+      "name": "Max",
+      "type": "dog",
+      "breed": "Labrador Retriever",
+      "age": "4 years",
+      "image": "https://th.bing.com/th/id/OIP.rlLWsmV8gfbWt2fnN_FYmwHaE8?w=259&h=184&c=7&r=0&o=5&dpr=1.5&pid=1.7",
+      "description": "Loyal and calm companion who loves long walks"
+    },
+    {
+      "id": 4,
+      "name": "Bella",
+      "type": "dog",
+      "breed": "Border Collie",
+      "age": "2.5 years",
+      "image": "https://images.pexels.com/photos/6470965/pexels-photo-6470965.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Smart and active dog who enjoys learning tricks"
+    },
+    {
+      "id": 5,
+      "name": "Rocky",
+      "type": "dog",
+      "breed": "Bulldog",
+      "age": "5 years",
+      "image": "https://th.bing.com/th/id/OIP.KNQFWc42a_p36E3iDGbCSQHaE8?w=248&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Chill and affectionate dog that loves lounging"
+    },
+    {
+      "id": 6,
+      "name": "Daisy",
+      "type": "dog",
+      "breed": "Poodle",
+      "age": "1.5 years",
+      "image": "https://th.bing.com/th/id/OIP.Qlqi8JeGq6Mjdy846_8sewHaEO?w=284&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Playful and well-groomed poodle looking for a loving home"
+    },
+
+    {
+      "id": 7,
+      "name": "Luna",
+      "type": "cat",
+      "breed": "Siamese",
+      "age": "1 year",
+      "image": "https://th.bing.com/th/id/OIP.kcM9g7cMAhrWYdwyRcziXgHaFj?w=210&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Gentle and affectionate cat who loves to cuddle"
+    },
+    {
+      "id": 8,
+      "name": "Milo",
+      "type": "cat",
+      "breed": "Tabby",
+      "age": "2.5 years",
+      "image": "https://th.bing.com/th?id=OIF.%2f%2fF7SkutTcCsR6%2bkJNHr%2fA&w=326&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7",
+      "description": "Curious and independent tabby who enjoys sunny windows"
+    },
+    {
+      "id": 9,
+      "name": "Cleo",
+      "type": "cat",
+      "breed": "British Shorthair",
+      "age": "3 years",
+      "image": "https://th.bing.com/th/id/OIP.FJNR86oJYfFZiKzf3nHXOQHaDs?w=303&h=174&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Calm and elegant cat with a plush coat"
+    },
+    {
+      "id": 10,
+      "name": "Simba",
+      "type": "cat",
+      "breed": "Maine Coon",
+      "age": "4 years",
+      "image": "https://th.bing.com/th/id/OIP.QJUUnKE_8qP_6Zg6tEpolwHaLG?w=123&h=184&c=7&r=0&o=5&dpr=1.5&pid=1.7",
+      "description": "Large, friendly Maine Coon who enjoys companionship"
+    },
+    {
+      "id": 11,
+      "name": "Nala",
+      "type": "cat",
+      "breed": "Persian",
+      "age": "5 years",
+      "image": "https://th.bing.com/th/id/OIP.OZOoOBEjYLB19v9zrbcfUwHaFA?w=230&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Quiet Persian cat who loves to be pampered"
+    },
+    {
+      "id": 12,
+      "name": "Oliver",
+      "type": "cat",
+      "breed": "Ragdoll",
+      "age": "2 years",
+      "image": "https://th.bing.com/th/id/OIP.d3gigoBnjJRf1HuuzGbdSgHaE7?w=243&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Laid-back Ragdoll who loves belly rubs and naps"
+    },
+
+    {
+      "id": 13,
+      "name": "Snowball",
+      "type": "rabbit",
+      "breed": "Holland Lop",
+      "age": "6 months",
+      "image": "https://th.bing.com/th/id/OIP.YLdqthTBkC-kY1hagBkImQHaE8?w=245&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+      "description": "Adorable rabbit who enjoys gentle handling"
+    },
+    {
+      "id": 14,
+      "name": "Thumper",
+      "type": "rabbit",
+      "breed": "Mini Rex",
+      "age": "1 year",
+      "image": "https://images.pexels.com/photos/301716/pexels-photo-301716.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Soft-furred bunny who loves hopping around play areas"
+    },
+    {
+      "id": 15,
+      "name": "Daisy",
+      "type": "rabbit",
+      "breed": "English Angora",
+      "age": "8 months",
+      "image": "https://images.pexels.com/photos/220938/pexels-photo-220938.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Fluffy and gentle rabbit who enjoys brushing sessions"
+    },
+    {
+      "id": 16,
+      "name": "Cocoa",
+      "type": "rabbit",
+      "breed": "Netherland Dwarf",
+      "age": "2 years",
+      "image": "https://images.pexels.com/photos/33152/rabbit-small-rabbit-miniature-rabbit-easter-bunny.jpg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Tiny and shy bunny that warms up with treats"
+    },
+    {
+      "id": 17,
+      "name": "Lily",
+      "type": "rabbit",
+      "breed": "Lionhead",
+      "age": "1.5 years",
+      "image": "https://images.pexels.com/photos/236230/pexels-photo-236230.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Playful and fluffy bunny with a lion-like mane"
+    },
+    {
+      "id": 18,
+      "name": "Pepper",
+      "type": "rabbit",
+      "breed": "Flemish Giant",
+      "age": "3 years",
+      "image": "https://images.pexels.com/photos/110820/pexels-photo-110820.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "description": "Large and cuddly rabbit that enjoys companionship"
+    }
+  ],
+
+  "veterinarians": [
+    {
+      "id": 1,
+      "name": "Dr. Sarah Johnson",
+      "specialization": "Small Animal Medicine",
+      "experience": "8 years",
+      "contact": "+1 (555) 123-4567",
+      "email": "s.johnson@vetclinic.com",
+      "image": "https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availableSlots": ["9:00 AM", "11:00 AM", "2:00 PM", "4:00 PM"],
+      "bookedSlots": ["10:00 AM", "3:00 PM"]
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "name": "24/7 Pet Emergency Clinic",
+      "phone": "+1 (555) 911-PETS",
+      "address": "123 Emergency Ave, Pet City"
+    },
+    {
+      "name": "Animal Poison Control",
+      "phone": "+1 (888) 426-4435",
+      "address": "National Hotline"
+    }
+  ],
+  "petCareGuides": [
+    {
+      "title": "Daily Pet Care Routine",
+      "category": "health",
+      "content": "Establish regular feeding times, exercise schedules, and grooming habits."
+    },
+    {
+      "title": "Nutrition Guidelines",
+      "category": "feeding",
+      "content": "Choose high-quality food appropriate for your pet's age, size, and health needs."
+    },
+    {
+      "title": "Training Tips",
+      "category": "training",
+      "content": "Use positive reinforcement and consistent commands for effective training."
+    },
+    {
+      "title": "Grooming Essentials",
+      "category": "grooming",
+      "content": "Brush your pet regularly, trim nails, and bathe them as needed to maintain hygiene and comfort."
+    },
+    {
+      "title": "Pet Safety at Home",
+      "category": "safety",
+      "content": "Keep toxic plants, foods, and small objects out of reach. Use gates or barriers when necessary."
+    },
+    {
+      "title": "Exercise & Mental Stimulation",
+      "category": "activity",
+      "content": "Engage your pet with daily walks, toys, and interactive games to support their physical and mental health."
+    }
+  ],
+  
+  "shelterEvents": [
+    {
+      "title": "Weekend Adoption Drive",
+      "date": "2025-01-25",
+      "description": "Special adoption event with reduced fees and meet-and-greet sessions"
+    },
+    {
+      "title": "Pet Care Workshop",
+      "date": "2025-02-05",
+      "description": "Learn about proper pet care, nutrition, and training techniques"
+    },
+    {
+      "title": "Vaccination & Microchip Clinic",
+      "date": "2025-03-10",
+      "description": "Low-cost vaccinations and microchipping services for dogs and cats"
+    },
+    {
+      "title": "Volunteer Orientation Day",
+      "date": "2025-04-02",
+      "description": "Introductory session for new volunteers to learn about shelter operations and roles"
+    }
+  ],
+
+  "successStories": [
+    {
+      "petName": "Max",
+      "adopter": "The Johnson Family",
+      "story": "Max found his forever home with a loving family and now enjoys daily walks in the park.",
+      "image": "https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=400"
+    }
+  ]
+}
