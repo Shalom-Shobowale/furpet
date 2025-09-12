@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Clock, Link, MapPin, Users } from "lucide-react";
+import { Clock, MapPin, Users } from "lucide-react";
 import { useUser } from "../../hook/useUser";
 
 const formatTime = (date: Date) => {
@@ -10,8 +10,10 @@ const formatTime = (date: Date) => {
     hour12: true,
   });
 };
-
-const Header: React.FC = () => {
+interface HeaderProps {
+  onHomeClick: () => void;
+}
+const Header: React.FC<HeaderProps> = ({ onHomeClick }) => {
   const { user } = useUser(); // get user but ignore visitorCount from hook
   const [currentTime, setCurrentTime] = useState(new Date());
   const [location, setLocation] = useState("Getting location...");
@@ -28,7 +30,7 @@ const Header: React.FC = () => {
   useEffect(() => {
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(
-        (position) => {
+        () => {
           setLocation("Pet City, CA");
         },
         () => {
@@ -55,7 +57,12 @@ const Header: React.FC = () => {
       <div className="container mx-auto w-[90%] py-4">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-center md:text-left">
-            <Link to="/" className="text-2xl md:text-3xl font-bold">Furever Care</Link>
+            <h1
+              className="text-2xl md:text-3xl font-bold cursor-pointer"
+              onClick={onHomeClick}
+            >
+              Furever Care
+            </h1>
             {/* <img src="logo.jpg" alt="logo" className="" /> */}
             {user && (
               <p className="text-blue-100 mt-1 font-semibold text-[1.2em]">
