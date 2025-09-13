@@ -58,7 +58,7 @@ const Header: React.FC<HeaderProps> = ({ onHomeClick }) => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-center md:text-left">
             <h1
-              className="text-2xl md:text-3xl font-bold cursor-pointer"
+              className="text-2xl md:text-3xl font-bold cursor-pointer font-per"
               onClick={onHomeClick}
             >
               Furever Care
